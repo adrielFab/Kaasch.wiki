@@ -1,1 +1,1 @@
-Welcome to the Kaasch wiki!
+[Coding Standards](https://github.com/adrielFab/Kaasch/wiki/Coding-Conventions-and-Standards-we-are-to-follow)
