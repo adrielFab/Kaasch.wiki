@@ -22,13 +22,10 @@ Below is a list of the coding conventions we are to follow. In addition, I will 
 import java.awt.peer.CanvasPeer;
 ```
 
-* Conditions and loop bracktes - After closing parenthesis, there should be a blank space, then the first curly bracket
-with the closing in the next 2 lines where the start of the condition or loop is located
+* Conditions and loop bracktes - After closing parenthesis, there should be a space right before the opening curly bracket
 ```
 if (condition) {
-
-    /* Handle the condition. */
-    ...
+    //come code here
 }
 ```
 
