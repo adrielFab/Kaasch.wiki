@@ -27,6 +27,10 @@ import java.awt.peer.CanvasPeer;
 if (condition) {
     System.out.println("Code inside condition starts here");
 }
+
+for (int i = 0; i < str.length(); i++) {
+    System.out.print("Notice the spaces in the for-loop");
+}
 ```
 
   Also applies for classes, interfaces... anything using curly brackets as containers
