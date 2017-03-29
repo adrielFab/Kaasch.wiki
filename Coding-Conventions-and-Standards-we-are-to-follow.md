@@ -2,7 +2,8 @@
 
 Below is a list of the coding conventions we are to follow. In addition, I will be listing preferred standards that we are to follow.
 
-* All source files should begin with a c-style comment 
+### Source Files
+All source files should begin with a c-style comment 
  ```
 /*
  * Classname 
@@ -14,15 +15,17 @@ Below is a list of the coding conventions we are to follow. In addition, I will 
  * Copyright notice
  */ 
 ```
-
-* Start with package, a new line, then the imports
+### Packages and Imports
+Start with package, a new line, then the imports
 ```
 \package java.awt;
 
 import java.awt.peer.CanvasPeer;
+import java.anotherPackage.Carl;
 ```
 
-* Conditions and loop bracktes - After closing parenthesis, there should be a space right before the opening curly bracket
+### Conditions and Loops
+After closing parenthesis, there should be a space right before the opening curly bracket
 ```
 if (condition) {
     System.out.println("Code inside condition starts here");
@@ -34,8 +37,9 @@ for (int i = 0; i < str.length(); i++) {
 ```
 
   Also applies for classes, interfaces... anything using curly brackets as containers
-* All long fields will follow camelCase, for example -> `editTextField`
 
+
+### Fields
 * One declaration per line unless of same type
 ```
 String startAddress;
@@ -44,12 +48,13 @@ String endAddress;
 String startAddress; endAddress; //notice the space
 ```
 * Constants are all caps : `int MAX_WIDTH`
+* All long fields will follow camelCase, for example -> `editTextField`
 * Android Studio widget variables are camel-case. No nicknames or aliases.
 ```
 textViewTitle;
 buttonSubmit;
 
-NOT 
+//NOT 
 Button_Submit;
 button-submit;
 ButtonSubmit;
