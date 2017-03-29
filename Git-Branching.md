@@ -7,6 +7,20 @@ For this project, we are only focusing on dev since we are only doing 1 release.
 - User Interface Task
 - Code Refactoring Task
 
+## First sync local with remove branches
+```
+git fetch
+```
+
+## Change branch
+```
+git checkout dev
+//you are now in dev
+```
+```
+git pull origin dev
+//you are updating dev
+```
 ## Creating a new branch from dev
 ```
 git checkout -b Name_of_Branch dev
@@ -16,11 +30,11 @@ git checkout -b Name_of_Branch dev
 ```
 git checkout -b IK-## dev
 ```
-- Code Refactor Task (include the user's author)
+- Code Refactor Task (include the author name)
 ```
 git checkout -b [Code Refactor] Saif dev
 ```
-- User Interface Task
+- User Interface Task (include the author name)
 ```
 git checkout -b [User Interface] Alex dev
 ```
