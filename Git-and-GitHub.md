@@ -41,7 +41,7 @@ git checkout -b UI_Adr dev //first 3 letters of first name
 
 To avoid merge conflicts, if 2 or more people are working on the same epic, this includes user interface or code refactor, each developer must each create their own branch.
 
-### Pull Requests
+# Pull Requests
 Pull request take 2 parameters : base and compare
 - base: this is the branch that will accept the changes
 - compare: this is the branch that will provide the changes
