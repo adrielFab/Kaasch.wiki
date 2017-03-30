@@ -32,12 +32,9 @@ git checkout -b IK-## dev
 ```
 - Code Refactor Task (include the author name)
 ```
-git checkout -b Refactor_Adr dev //first 3 letters of first name
+git checkout -b Refactor_IK-### dev //ID of task
 ```
-- User Interface Task (include the author name)
-```
-git checkout -b UI_Adr dev //first 3 letters of first name
-```
+
 
 To avoid merge conflicts, if 2 or more people are working on the same epic, this includes user interface or code refactor, each developer must each create their own branch.
 
